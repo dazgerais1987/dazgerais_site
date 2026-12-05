@@ -934,7 +934,7 @@ input {
     }
 
     .coluna_nav_listas_airsoft {
-        width: 70vw;
+        width: 100%;
         margin: 0 auto;
     }
 
@@ -952,7 +952,7 @@ input {
 
     /* ===== PÁGINA CAMPOS LOJAS E EVENTOS ===========================================*/
     .artigos_airsoft_coluna {
-        width: 70vw;
+        width: 100%;
         display: block;
         margin: 0 auto;
     }
