@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Times de Airsoft</title>
+</head>
+<body>
+    <header>
+        <img class="img_logo" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNTk0-6Qx9rz5YWkXmSlxFgvO9hmtrepeSWbd0eSJrAD31WOjD0hllyR3C95a3IrIGvs9TES2AyJYE9Jty_GcjP9isn_wBljYfxxWXxspR7FfVIayEfhlZYSKXM8a-ia4mW70y6OlAZS2bZ-Q0HPED_cfdLkB-Z5aJ0-mSvFkVqYDvol0DmnTR65uLMpMt/s744/logo%20airsoft.png" alt="Logo Airsoft">
+        <img class="img_banner" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQE-hDv5b8K5odIpwKEKnLKVQDTD0dSmi_DVxHlQ_ttzjiANlHi4CY4FdOE62_TMIdXxehQBrKAxFBwSucwAj4ixH36TYeNLzYKipMYTW2elKDjMRLebs6yfynGyHa8KojRGY15A7-6xA_dToMab-UbXG6Dk32Ngt-K3muQ5tWVlTKb3RM0PJA6HT0YDPU/s1793/banner_dazgerais.png" alt="Banner Daz Gerais">
+    </header>
+
+    <nav class="nav_menu">
+        <ul class="menu">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="airsoft.html">AIRSOFT</a></li>
+            <li><a href="camposairsoft.html">CAMPOS</a></li>
+            <li><a href="lojasairsoft.html">LOJAS</a></li>
+            <li><a href="eventos_airsoft.html">EVENTOS</a></li>
+            <li><a href="timesairsoft.html"><u>TIMES</u></a></li>
+            <li><a href="contato.html">CONTATO</a></li>
+        </ul>
+    </nav>
+
+    <main class="container_airsoft">
+        <div class="conteudos_airsoft">
+            <section class="section_camplojatimes_airsoft">
+
+                <h1>Escolha sua localização:</h1>
+
+                <div class="grupo-campo">
+                    <label for="estado">Estado:</label>
+                    <select id="estado">
+                        <option value="">Selecione um estado...</option>
+                        <option value="#">Minas Gerais</option>
+                        <option value="#">Rio de Janeiro</option>
+                        <option value="sptimes.html">São Paulo</option>
+                    </select>
+                    </br></br>
+                </div>
+
+                <h2>CUPONS DE DESCONTOS</h2>
+
+                <h3>Quer cupons de descontos em lojas e campos? <a href="cuponsdescontos.html">Acesse aqui.</a></h3>
+
+                </br>
+                <p>Por enquanto só de São Paulo, demais estados em criação...</p>
+                <p>Quer incruir e divulgar seu time de airsoft? <a href="contato.html">Entre em contato!</a></p>
+
+                <script>
+                    const selectEstado = document.getElementById("estado");
+
+                    // Evento disparado ao escolher um Estado (Redirecionamento direto)
+                    selectEstado.addEventListener("change", function () {
+                        const paginaDestino = this.value;
+
+                        if (paginaDestino && paginaDestino !== "#") {
+                            window.location.href = paginaDestino;
+                        }
+                    });
+                </script>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        
+        <p>&copy; Daz Gerais 2027</p>
+        
+        <a href="https://www.instagram.com/dazgerais87" target="_blank">Instagram</a>
+                
+    </footer>
+</body>
+</html>

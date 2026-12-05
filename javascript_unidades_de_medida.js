@@ -1,4 +1,4 @@
-const msg_resultado = document.getElementById("resultado");
+const msg_resultado = document.getElementById("resultado_dg");
 
 //Conversão das medidas americanas para brasileiras:
 
