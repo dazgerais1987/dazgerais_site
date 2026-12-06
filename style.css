@@ -311,10 +311,6 @@ footer {
     font-size: 1.2rem;
 }
 
-.conteudo_lateral_airsoft p {
-    font-size: 1rem;
-}
-
 .conteudo_lateral_airsoft a {
     font-size: 1rem;
 }
@@ -546,7 +542,7 @@ footer {
 
 .img_galeria_airsoft {
     width: 100%; /*Faz a imagem preencher perfeitamente a sua coluna */
-    max-width: 350px;
+    /* max-width: 350px; */
     height: auto; /* Mantém a proporção quadrada original sem distorcer */
     display: block;
     border-radius: 12px; /* Arredonda levemente os cantos para combinar levemente com a imagem*/
@@ -900,6 +896,31 @@ input {
 }
 
 @media (max-width: 800px) {
+    h1 {
+        font-size: 1.2rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    p, a, ul, li {
+        font-size: 0.9rem;
+    }
+
+    .section_paginas_airsoft {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .artigos_airsoft {
+        width: 100%;
+    }
+    
     .img_logo {
         margin: 0 auto;
     }
@@ -943,7 +964,7 @@ input {
     }
 
     .img_galeria_airsoft {
-        max-width: 70vw;
+        max-width: 100%;
     }
 
     /* ===== PÁGINA CAMPOS LOJAS E EVENTOS ===========================================*/
@@ -953,7 +974,32 @@ input {
         margin: 0 auto;
     }
 
-    /* ===== # ========================================================*/
+    /* ===== GALERIAS DE FOTOS E VÍDEOS ==============================*/
+    .grade_artigos_airsoft {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    
+    .coluna1_airsoft {
+        padding-left: 0;
+        padding-right: 0;
+        margin-left: 0;
+        margin-right: 0;
+        width: 100%;
+    }
+
+    .coluna_nav_listas_airsoft {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .fotos_videos_campo {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .fotos_videos_campo iframe {
+        max-width: 100%;
+    }
 
     /* ===== # ========================================================*/
 
@@ -988,7 +1034,7 @@ input {
         margin: 0 auto;
         padding-left: 0;
         padding-right: 0;
-        width: 80%;
+        width: 100%;
         min-width: auto;
     }
 
@@ -1000,11 +1046,7 @@ input {
 
     .coluna_nav_listas_airsoft {
         margin: 0 auto;
-        width: 80%;
+        width: 100%;
         min-width: auto;
-    }
-
-    .fotos_videos_campo iframe {
-        max-width: 70vw;
     }
 }
